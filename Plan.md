@@ -1,11 +1,11 @@
 > **Generated mirror — do not edit this page.**
-> Source: [`docs/OPTIFEED-INDUSTRY-GRADE-PLAN v3.md`](https://github.com/J-Akiru5/OptiFeed/blob/53716c9/docs/OPTIFEED-INDUSTRY-GRADE-PLAN%20v3.md) at `53716c9` (2026-11-02).
+> Source: [`docs/OPTIFEED-INDUSTRY-GRADE-PLAN v3.md`](https://github.com/J-Akiru5/OptiFeed/blob/09be626/docs/OPTIFEED-INDUSTRY-GRADE-PLAN%20v3.md) at `09be626` (2026-11-02).
 > The plan is one versioned file; this page only summarises its shape.
 > Open a pull request against `develop` to change the canonical file.
 
 # The hardening plan
 
-[Read the plan at `53716c9`](https://github.com/J-Akiru5/OptiFeed/blob/53716c9/docs/OPTIFEED-INDUSTRY-GRADE-PLAN%20v3.md). It records
+[Read the plan at `09be626`](https://github.com/J-Akiru5/OptiFeed/blob/09be626/docs/OPTIFEED-INDUSTRY-GRADE-PLAN%20v3.md). It records
 what to change, in what order, how each change is proven, and an update log with
 the base commit of every amendment.
 

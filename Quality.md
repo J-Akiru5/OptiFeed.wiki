@@ -1,12 +1,12 @@
 > **Generated mirror — do not edit this page.**
-> Source: [`package.json`](https://github.com/J-Akiru5/OptiFeed/blob/53716c9/package.json) at `53716c9` (2026-11-02).
+> Source: [`package.json`](https://github.com/J-Akiru5/OptiFeed/blob/09be626/package.json) at `09be626` (2026-11-02).
 > Commands are read from the repository's package.json; run them before a pull request.
 > Open a pull request against `develop` to change the canonical file.
 
 # Quality gates
 
 CI runs these on every pull request into `develop`. Run the cheap ones locally
-first; the full list is in [`package.json`](https://github.com/J-Akiru5/OptiFeed/blob/53716c9/package.json).
+first; the full list is in [`package.json`](https://github.com/J-Akiru5/OptiFeed/blob/09be626/package.json).
 
 | Command | What it proves |
 | --- | --- |
@@ -20,6 +20,6 @@ first; the full list is in [`package.json`](https://github.com/J-Akiru5/OptiFeed
 
 ## Testing guides
 
-- [End-to-end tests](https://github.com/J-Akiru5/OptiFeed/blob/53716c9/docs/e2e.md)
-- [Internationalisation](https://github.com/J-Akiru5/OptiFeed/blob/53716c9/docs/i18n.md)
-- [Quality pass, 2026-10-22](https://github.com/J-Akiru5/OptiFeed/blob/53716c9/docs/quality-pass-2026-10-22.md)
+- [End-to-end tests](https://github.com/J-Akiru5/OptiFeed/blob/09be626/docs/e2e.md)
+- [Internationalisation](https://github.com/J-Akiru5/OptiFeed/blob/09be626/docs/i18n.md)
+- [Quality pass, 2026-10-22](https://github.com/J-Akiru5/OptiFeed/blob/09be626/docs/quality-pass-2026-10-22.md)
